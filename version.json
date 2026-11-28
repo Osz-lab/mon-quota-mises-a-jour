@@ -1,10 +1,10 @@
 {
-    "version":  "0.7.0",
+    "version":  "0.8.0",
     "apk_url":  "https://github.com/Osz-lab/mon-quota-mises-a-jour/releases/download/v0.7.0/MonQuota-0.7.0.apk",
     "sha256":  "64b1cffb5a1e3186f8feded96c6da1f3c6732320064e755cf1e833e829b5c06d",
     "apk_min":  "0.6.0",
-    "pck_url":  "https://github.com/Osz-lab/mon-quota-mises-a-jour/releases/download/v0.7.0/MonQuota-0.7.0.pck",
-    "pck_sha256":  "ecc7452e9a08235101dfd36cad851a7d6f79589b81ea157fd5a990b9a9083838",
-    "notes":  "Ta petite sorcière a une garde-robe ✦ Touche-la (en haut à gauche) pour l\u0027habiller : 100 chapeaux, tenues, chaussures, maquillages et objets à collectionner. Tu gagnes des points en remplissant tes jours : +10 par jour, +1 par unité au-dessus de l\u0027objectif, +25 pour 5 jours d\u0027affilée, +100 par mois réussi, +300 par trimestre réussi. Tes jours déjà remplis comptent : tu as déjà des points à dépenser !",
+    "pck_url":  "https://github.com/Osz-lab/mon-quota-mises-a-jour/releases/download/v0.8.0/MonQuota-0.8.0.pck",
+    "pck_sha256":  "2abcaabfd70feda414d55b6aed90682951c12a2c4010854191715311318d684c",
+    "notes":  "Nouvel onglet « Paies » ✦ Touche « Lire un bulletin de paie », choisis le PDF de ta fiche de paie : l\u0027appli trouve tes primes et les compare à ce qu\u0027elle avait estimé. Seules les primes sont gardées, ni ton salaire ni tes infos perso. Un graphique montre tes mois : au-dessus ou en dessous de l\u0027objectif, et les trimestres tenus.",
     "date":  "2026-11-28"
 }
