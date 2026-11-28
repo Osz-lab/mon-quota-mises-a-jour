@@ -1,10 +1,10 @@
 {
-    "version":  "0.6.2",
-    "apk_url":  "https://github.com/Osz-lab/mon-quota-mises-a-jour/releases/download/v0.6.0/MonQuota-0.6.0.apk",
-    "sha256":  "7c7b183106b2d0b69b2ce6fdbdf054bd4b2aed782d3b078c10acfbe3a7820727",
-    "apk_min":  "0.6.0",
-    "pck_url":  "https://github.com/Osz-lab/mon-quota-mises-a-jour/releases/download/v0.6.2/MonQuota-0.6.2.pck",
-    "pck_sha256":  "db332bf1d6fc1fe6503a6c0e7cf27bc43c7415ff9fb8457f3bb6a0c1980f4642",
-    "notes":  "Nouveau : les jours en téléphonie ✦ Au-dessus du quota, touche « Téléphonie · 60 » avant de rentrer ton chiffre : ce jour-là, l\u0027objectif passe à 60. L\u0027objectif du mois additionne tes jours (35 en service, 60 en téléphonie) et la prime reste à 3 € par unité en plus. Les jours en téléphonie ont un petit point jaune dans le calendrier.",
-    "date":  "2026-11-26"
+    "version":  "0.7.0",
+    "apk_url":  "https://github.com/Osz-lab/mon-quota-mises-a-jour/releases/download/v0.7.0/MonQuota-0.7.0.apk",
+    "sha256":  "64b1cffb5a1e3186f8feded96c6da1f3c6732320064e755cf1e833e829b5c06d",
+    "apk_min":  "0.7.0",
+    "pck_url":  "https://github.com/Osz-lab/mon-quota-mises-a-jour/releases/download/v0.7.0/MonQuota-0.7.0.pck",
+    "pck_sha256":  "ecc7452e9a08235101dfd36cad851a7d6f79589b81ea157fd5a990b9a9083838",
+    "notes":  "Ta petite sorcière a une garde-robe ✦ Touche-la (en haut à gauche) pour l\u0027habiller : 100 chapeaux, tenues, chaussures, maquillages et objets à collectionner. Tu gagnes des points en remplissant tes jours : +10 par jour, +1 par unité au-dessus de l\u0027objectif, +25 pour 5 jours d\u0027affilée, +100 par mois réussi, +300 par trimestre réussi. Tes jours déjà remplis comptent : tu as déjà des points à dépenser !",
+    "date":  "2026-11-28"
 }
