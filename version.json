@@ -1,10 +1,10 @@
 {
-    "version":  "0.8.0",
+    "version":  "0.8.1",
     "apk_url":  "https://github.com/Osz-lab/mon-quota-mises-a-jour/releases/download/v0.7.0/MonQuota-0.7.0.apk",
     "sha256":  "64b1cffb5a1e3186f8feded96c6da1f3c6732320064e755cf1e833e829b5c06d",
     "apk_min":  "0.6.0",
-    "pck_url":  "https://github.com/Osz-lab/mon-quota-mises-a-jour/releases/download/v0.8.0/MonQuota-0.8.0.pck",
-    "pck_sha256":  "2abcaabfd70feda414d55b6aed90682951c12a2c4010854191715311318d684c",
-    "notes":  "Nouvel onglet « Paies » ✦ Touche « Lire un bulletin de paie », choisis le PDF de ta fiche de paie : l\u0027appli trouve tes primes et les compare à ce qu\u0027elle avait estimé. Seules les primes sont gardées, ni ton salaire ni tes infos perso. Un graphique montre tes mois : au-dessus ou en dessous de l\u0027objectif, et les trimestres tenus.",
+    "pck_url":  "https://github.com/Osz-lab/mon-quota-mises-a-jour/releases/download/v0.8.1/MonQuota-0.8.1.pck",
+    "pck_sha256":  "abe823065614e13aa3e3a32552defb10f58db4a361dd9b05f733b2940f4d7d6a",
+    "notes":  "L\u0027onglet « Paies » défile maintenant au doigt, comme les autres.",
     "date":  "2026-11-28"
 }
