@@ -1,10 +1,10 @@
 {
-    "version":  "0.8.1",
+    "version":  "0.8.2",
     "apk_url":  "https://github.com/Osz-lab/mon-quota-mises-a-jour/releases/download/v0.7.0/MonQuota-0.7.0.apk",
     "sha256":  "64b1cffb5a1e3186f8feded96c6da1f3c6732320064e755cf1e833e829b5c06d",
     "apk_min":  "0.6.0",
-    "pck_url":  "https://github.com/Osz-lab/mon-quota-mises-a-jour/releases/download/v0.8.1/MonQuota-0.8.1.pck",
-    "pck_sha256":  "abe823065614e13aa3e3a32552defb10f58db4a361dd9b05f733b2940f4d7d6a",
-    "notes":  "L\u0027onglet « Paies » défile maintenant au doigt, comme les autres.",
-    "date":  "2026-11-28"
+    "pck_url":  "https://github.com/Osz-lab/mon-quota-mises-a-jour/releases/download/v0.8.2/MonQuota-0.8.2.pck",
+    "pck_sha256":  "19daf449aee3ec4866b8d62c5066e282b6cb68413121522cbdeb596998037ccd",
+    "notes":  "Comprends ta fiche de paie ✦ Dans « Paies », lis ton bulletin puis touche « Enregistrer et comprendre ma fiche » : chaque ligne est expliquée simplement, avec tes chiffres, et un résumé montre le chemin du brut au net. Si une ligne est nouvelle, l\u0027appli la note pour qu\u0027on l\u0027ajoute (sans aucun montant). Le bouton retour du téléphone ne saute plus deux écrans d\u0027un coup.",
+    "date":  "2026-11-29"
 }
