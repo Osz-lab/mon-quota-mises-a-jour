@@ -1,10 +1,10 @@
 {
-    "version":  "0.9.0",
+    "version":  "0.10.0",
     "apk_url":  "https://github.com/Osz-lab/mon-quota-mises-a-jour/releases/download/v0.7.0/MonQuota-0.7.0.apk",
     "sha256":  "64b1cffb5a1e3186f8feded96c6da1f3c6732320064e755cf1e833e829b5c06d",
     "apk_min":  "0.6.0",
-    "pck_url":  "https://github.com/Osz-lab/mon-quota-mises-a-jour/releases/download/v0.9.0/MonQuota-0.9.0.pck",
-    "pck_sha256":  "b40e45fb6f638d2632454609c1bf3dfd5f1340359ad86dc2344a1325a6c4b88c",
-    "notes":  "La mascotte se transforme ✦ Une fois par jour, quand tu valides ton quota, elle fait sa transformation magique en 3D. Touche l\u0027écran pour passer. Si ton téléphone est en silencieux, elle se joue sans le son. Tu peux aussi couper le son ou l\u0027arrêter dans les réglages.",
+    "pck_url":  "https://github.com/Osz-lab/mon-quota-mises-a-jour/releases/download/v0.10.0/MonQuota-0.10.0.pck",
+    "pck_sha256":  "44bac7f5fa0e54d537848d867a5b3f07ead4fd75bdc2ed6b633e9faa7d36ee51",
+    "notes":  "Une deuxième transformation ✦ La mascotte se change aussi en maid, avec une petite danse. Elle alterne avec la sorcière, un jour sur deux. Tu peux revoir les deux dans les réglages.",
     "date":  "2026-12-29"
 }
